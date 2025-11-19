@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.19.1",
+    "@codemirror/basic-setup": "^0.20.0",
+    "@codemirror/lang-javascript": "^6.2.4",
+    "@stomp/stompjs": "^7.2.1",
+    "codemirror": "^6.0.2",
+    "sockjs-client": "^1.6.1",
+    "y-codemirror.next": "^0.3.5",
+    "yjs": "^13.6.27"
+  },
+  "devDependencies": {
+    "@types/sockjs-client": "^1.5.4"
+  }
+}
